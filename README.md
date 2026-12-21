@@ -1,8 +1,7 @@
 # Hi, I'm Vedang
 
-Final-year Computer Science student at YCCE, Nagpur. I build AI systems in Python, mostly computer vision and LLM applications, and I write down what did not work as well as what did.
+Final-year Computer Science student. I build AI systems in Python, mostly computer vision and LLM applications, and I write down what did not work as well as what did.
 
-**Looking for a 6-month, full-time AI/ML engineering internship from January 2027.**
 
 [Email](mailto:kimmatkarvedang@gmail.com) · [LinkedIn](https://linkedin.com/in/vedang-kimmatkar)
 
@@ -20,7 +19,6 @@ Give it a photo of an industrial part. It finds the defects, outlines them and w
 |---|---|---|
 | [notes-qa](https://github.com/VEDANg04/notes-qa) | Answers questions about your PDFs and cites the file and page | FAISS, Sentence Transformers, Ollama, FastAPI |
 | [Glucentra](https://github.com/VEDANg04/glucentra-diabetes-risk) | Estimates diabetes risk from lifestyle inputs, trained on 253,680 survey records (college team project) | XGBoost, LightGBM, scikit-learn, FastAPI |
-| [VibeGuard](https://github.com/VEDANg04/predictive-maintenance-using-machine-learning) | Flags bearing faults from vibration signals | scikit-learn, SciPy, Streamlit |
 | [COSMOS database](https://github.com/VEDANg04/cosmos-student-database) | Stores event registrations, teams and payments for a student forum | MySQL |
 
 ## Skills
