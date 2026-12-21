@@ -17,7 +17,7 @@ Give it a photo of an industrial part. It finds the defects, outlines them and w
 
 | Project | What it does | Built with |
 |---|---|---|
-| [DocCite](https://github.com/VEDANg04/notes-qa) | Answers questions about your PDFs and cites the file and page | FAISS, Sentence Transformers, Ollama, FastAPI |
+| [DocCite](https://github.com/VEDANg04/DocCite) | Answers questions about your PDFs and cites the file and page | FAISS, Sentence Transformers, Ollama, FastAPI |
 | [Glucentra](https://github.com/VEDANg04/glucentra-diabetes-risk) | Estimates diabetes risk from lifestyle inputs, trained on 253,680 survey records (college team project) | XGBoost, LightGBM, scikit-learn, FastAPI |
 | [COSMOS database](https://github.com/VEDANg04/cosmos-student-database) | Stores event registrations, teams and payments for a student forum | MySQL |
 
